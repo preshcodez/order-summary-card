@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+:root {
+    /* ### Primary  */
+    --Blue100: hsl(225, 100%, 94%);
+    --Blue700: hsl(245, 75%, 52%);
+    /* ### Neutral  */
+    --Blue50: hsl(225, 100%, 98%);
+    --Gray600: hsl(224, 23%, 55%);
+    --Blue950: hsl(223, 47%, 23%);
+    --purple: hsl(245, 85%, 74%);
+}
+
+/* body {
+    font-size: 16px;
+    font-family: "Red Hat Display", sans-serif;
+    max-width: 1440px;
+    background: var(--Blue100);
+    
+} */
+
+/* .summary-container{
+    background-image: url(images/pattern-background-desktop.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+} */
+
+/* .summary{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+/* .card{
+    background-color: var(--Blue50);
+    width: 380px;
+    border-radius: 10px;
+    margin-block: 6rem;    
+} */
+
+
+/* .summary-images img{
+    width:100%;
+    display: block;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+} */
+
+/* .summary-description{
+    padding: 35px;
+    text-align: center;
+} */
+
+/* .summary-description h3, h4{
+    font-weight: 900;
+    padding-bottom: 10px;
+   
+} */
+
+/* p{
+    font-size: 16px;
+    color: var(--Gray600);
+} */
+
+/* .summary-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--Blue100);
+    margin-block: 20px;
+    padding: 10px;
+    border-radius: 10px;
+} */
+
+/* .summary-plan{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+} */
+
+/* .summary-plan p a {
+    color: var(--Blue700);
+    font-weight: 600;
+} */
+
+/* button{
+    padding: 10px;
+    width: 100%;
+    margin-block: 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px var(--Blue700);
+    background-color: var(--Blue700);
+    outline: none;
+    margin-bottom: 10px;
+    color: var(--Blue50);
+} */
+
+
+/*   
+
+
+
+
+

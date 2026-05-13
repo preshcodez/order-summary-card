@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order summary card</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="text-[16px] font-['red_Hat_Display'] max-w-[1440px] bg-[var(--Blue100)]">
+    <div class=" bg-[url('images/pattern-background-desktop.svg')] bg-center bg-no-repeat bg-cover h-[70vh] mx-auto ">
+      <div class="flex items-center justify-center ">
+        <div class="bg-[var(--Blue50)] rounded-[10px] my-24 w-[375px]  ">
+          <div>
+            <img 
+            src="images/illustration-hero.svg" 
+            alt="" 
+            class="w-full block rounded-tr-[10px] rounded-tl-[10px]">
+          </div>
+          <div class="p-[35px] text-center space-y-5 max-w-[375px]:p-5">
+            <h3 class="font-semibold  text-xl">Order Summary</h3>
+            <p class="text-[var(--Gray600)]">
+              You can now listen to millions of songs, audiobooks, and podcasts
+              on any device anywhere you like!
+            </p>
+            <div class="flex justify-between items-center bg-[var(--Blue100)] p-[12px] rounded-[10px] max-w-[375px]:flex-col max-w-[375px]:gap-3">
+              <div class="flex items-center gap-[10px]">
+                <div class="music-image">
+                  <img src="images/icon-music.svg" alt="" />
+                </div>
+                <div>
+                  <h4 class="font-semibold">Annual Plan</h4>
+                  <p class="text-[var(--Gray600)]">$59.99/year</p>
+                </div>
+              </div>
+              <p class="text-[var(--Blue700)] font-semibold hover:text-[var(--purple)] duration-300"><a href="">Change</a></p>
+            </div>
+            <button class="p-[10px] w-full my-[10px] rounded-[10px]
+            shadow-[0_5px_10px_var(--Blue700)] bg-[var(--Blue700)] text-[var(--Blue50)] hover:bg-[var(--purple)] hover:text-[var(--Blue700)] duration-300 max-w-[375px]:text-[14px]">Proceed to Payment</button>
+            <p class="text-[var(--Gray600)] hover:text-[var(--Blue950)] font-bold"><a href="">Cancel Order</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
